@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // VEIL DEMO MODE ONLY.
+    // Any authenticated test account can read and write all Firestore documents.
+    // This deliberately removes schema/rule mismatches that caused the demo's
+    // Messages, comments, replies, profile search and interaction permission errors.
+    // NEVER use these rules for production or real private user data.
+    match /{document=**} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}

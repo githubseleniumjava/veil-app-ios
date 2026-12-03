@@ -1,0 +1,19 @@
+{
+  "name": "veil-social",
+  "version": "0.5.9",
+  "private": true,
+  "scripts": {
+    "build": "echo Static app ready in www/",
+    "android:init": "npx cap add android && cp google-services.json android/app/google-services.json && npx cap sync android",
+    "android:sync": "cp google-services.json android/app/google-services.json && npx cap sync android",
+    "pwa:deploy": "firebase deploy --only hosting",
+    "pwa:preview": "firebase emulators:start --only hosting"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

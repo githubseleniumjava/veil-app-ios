@@ -1,0 +1,9 @@
+{
+  "appId": "com.veil.social",
+  "appName": "VEIL",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
